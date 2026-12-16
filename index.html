@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}[hidden]{display:none!important}</style>
+<title>纖維鞘動畫影片</title>
+<meta name="claude:search" content="自動播放的動畫影片網頁，用字幕和可開關的語音旁白，一步一步說明 Port-A 導管末端長出纖維鞘或血塊後，為什麼推得進去卻抽不到血，藥水又怎麼倒流到皮下、沿針滲出。可暫停、拖曳時間軸、選段落。人工血管、回血、外滲護理教學影片。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1c0c10;--ink:#fff1f0;--line:#a8737b;--pink:#ffb3bc;--blue:#7cc7ff}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:clip;padding-block:20px 32px;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+main{max-width:1120px;margin:auto;display:grid;gap:14px 32px;grid-template-columns:minmax(0,1fr)}
+h1{font-size:clamp(25px,3.2vw,34px);line-height:1.2;font-weight:900;margin:0;text-wrap:balance}
+.film{width:100%;max-width:max(330px,min(700px,calc((100vh - 300px)*1.085)));margin-inline:auto}
+.stage{position:relative;border-radius:14px;overflow:hidden}
+.stage svg{display:block;width:100%;height:auto}
+svg text{font-family:inherit;font-size:22px;font-weight:700}
+#badge{position:absolute;right:12px;bottom:12px;padding:4px 16px;border-radius:8px;font-size:20px;font-weight:900;color:#fff}
+#card{position:absolute;inset:0;background:#1c0c10ee;display:flex;flex-direction:column;justify-content:center;gap:clamp(10px,2.4vw,22px);padding:6%;font-size:clamp(17px,2.6vw,23px);font-weight:700;line-height:1.4}
+#card p{margin:0}
+#card span{display:block;font-weight:400;font-size:.8em}
+#cap{font-size:clamp(18px,2.2vw,22px);line-height:1.55;font-weight:500;min-height:4.7em;margin:12px 0 4px}
+input[type=range]{width:100%;height:32px;margin:0;accent-color:var(--pink);cursor:pointer}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:inherit;font-weight:700;min-height:46px;padding:6px 16px;border:2px solid var(--line);border-radius:10px;background:transparent;color:inherit;cursor:pointer}
+#play{background:var(--pink);color:#2b1015;border-color:var(--pink);min-width:7em}
+#voice[aria-pressed=true],#slow[aria-pressed=true]{background:var(--blue);color:#06233c;border-color:var(--blue)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+#clock{margin-left:auto;font-variant-numeric:tabular-nums}
+.list{display:grid;gap:6px;align-content:start;grid-template-columns:repeat(2,minmax(0,1fr))}
+.list h2{font-size:18px;margin:0;grid-column:1/-1}
+.list button{text-align:left;font-weight:500;padding:6px 12px;border-width:1px}
+.list button[aria-current=true]{background:#5d1a27;border-color:var(--pink);font-weight:700}
+.small{font-size:14px;line-height:1.55;margin:0;color:#e9cfd0}
+a{color:var(--blue)}
+@media(min-width:900px){
+main{grid-template-columns:minmax(0,1fr) 250px}
+h1,.small{grid-column:1/-1}
+.list{grid-template-columns:minmax(0,1fr)}
+}
+</style></head><body>
+<main>
+<h1>為什麼推得進去，卻抽不到血？</h1>
+<div class="film">
+<div class="stage">
+<svg id="svg" viewBox="0 0 640 590" role="img" aria-labelledby="cap">
+<rect x="-50" width="740" height="590" fill="#eaf3f7"/>
+<rect y="112" width="640" height="478" fill="#ffdf9e"/>
+<g fill="#ffd07a"><ellipse cx="420" cy="180" rx="46" ry="26"/><ellipse cx="540" cy="250" rx="54" ry="30"/><ellipse cx="430" cy="320" rx="50" ry="28"/><ellipse cx="60" cy="350" rx="48" ry="24"/><ellipse cx="190" cy="352" rx="50" ry="24"/><ellipse cx="575" cy="350" rx="44" ry="22"/></g>
+<rect y="112" width="640" height="30" fill="#e59f86"/>
+<text x="624" y="135" text-anchor="end" fill="#3a0f0a">皮膚</text><text x="624" y="186" text-anchor="end" fill="#5a3600">皮下組織</text>
+<ellipse id="pool" cx="135" cy="222" rx="122" ry="72" fill="#2f95e6" opacity="0"/>
+<rect y="392" width="640" height="176" fill="#8c1226"/><rect y="404" width="640" height="152" fill="#b3203a"/>
+<g id="flow" fill="#cf4a62"></g>
+<text x="18" y="542" fill="#fff">大血管（上腔靜脈）</text><text x="624" y="436" text-anchor="end" fill="#fff">往心臟 →</text>
+<g id="sheath" opacity=".88"><polyline id="sh1" fill="none" stroke="#ffe7bd" stroke-linejoin="round"/><circle id="sh2" cy="480" fill="#ffe7bd"/></g>
+<path id="cat" d="M188 232H226C300 232 296 300 314 366C332 440 356 480 420 480H520" fill="none" stroke="#5c6670" stroke-width="28"/>
+<path d="M188 232H226C300 232 296 300 314 366C332 440 356 480 420 480H521" fill="none" stroke="#f3f6f8" stroke-width="17"/>
+<path d="M62 262V206Q62 190 78 190H172Q188 190 188 206V262Q188 270 180 270H70Q62 270 62 262Z" fill="#5c6670"/>
+<rect x="78" y="206" width="112" height="48" rx="6" fill="#f3f6f8"/><rect x="84" y="186" width="82" height="20" rx="6" fill="#a9b6c0"/>
+<path d="M160 52H125V236" fill="none" stroke="#39434c" stroke-width="11" stroke-linejoin="round"/><path d="M160 52H125V236" fill="none" stroke="#f3f6f8" stroke-width="5" stroke-linejoin="round"/>
+<rect x="160" y="32" width="220" height="40" rx="5" fill="#fff" stroke="#39434c" stroke-width="3"/><rect id="fluid" x="162" y="34" width="0" height="36"/><g id="plg"><rect x="300" y="33" width="9" height="38" fill="#39434c"/><rect x="309" y="48" width="120" height="8" fill="#39434c"/><rect x="427" y="34" width="8" height="36" rx="3" fill="#39434c"/></g>
+<text x="108" y="100" text-anchor="end" fill="#22303a">角針</text><text x="62" y="300" fill="#3a2400">圓盤（Port）</text><text x="338" y="272" fill="#3a2400">導管</text>
+<ellipse id="clot" rx="13" ry="25" fill="#3d0410" stroke="#ff9db0" stroke-width="2"/>
+<path id="route" fill="none" stroke="none"/>
+<g id="dots" stroke="#fff"></g>
+<g id="leak"><path id="drop" d="M141 111q16-20 34 0z" fill="#0070d2"/><text x="184" y="104" fill="#004a8f">藥水沿針滲出</text></g>
+<text id="lab" text-anchor="middle" fill="#fff"></text><text id="stop" x="592" y="488" text-anchor="middle" fill="#fff">血進不來</text>
+</svg>
+<div id="badge"></div>
+<div id="card"><p>推得順，不等於安全<span>只證明水有地方去，不能證明水去對地方</span></p><p>胸部 X 光看不到纖維鞘<span>要看藥水往哪裡流，得打顯影劑</span></p><p>沒有回血，先不給藥，通知醫師<span>起疱性藥品（漏出會造成組織壞死的藥）更要小心</span></p></div>
+</div>
+<p id="cap"></p>
+<input id="seek" type="range" min="0" step="0.05" value="0" aria-label="播放時間">
+<div class="bar"><button id="play">播放</button><button id="prev">上一段</button><button id="next">下一段</button><button id="slow" aria-pressed="false">慢速</button><button id="voice" aria-pressed="false">語音旁白</button><span id="clock"></span></div>
+</div>
+<nav class="list" aria-label="段落"><h2>段落</h2></nav>
+<p class="small">簡化示意，沒有照實際比例。「從皮下再沿針滲到皮膚」是依原理推論。機轉依據：Madico 2016（<a href="https://doi.org/10.1594/ecr2016/C-1751">10.1594/ecr2016/C-1751</a>）、Monzawa 2013（<a href="https://doi.org/10.1594/ecr2013/C-1283">10.1594/ecr2013/C-1283</a>）、加拿大血管通路學會 2019 阻塞處理指引（無 DOI）。教學用途，處置依院內規範與醫師醫囑。</p>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),cat=$('cat'),route=$('route'),NS='http://www.w3.org/2000/svg',N=90,P=[];
+const L=cat.getTotalLength(),cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ease=v=>{v=cl(v);return v*v*(3-2*v)},mix=(a,b,k)=>a+(b-a)*k;
+// 沿導管取樣並算垂直方向，用來畫導管外面的回流路線
+for(let i=0;i<=N;i++){const s=L*i/N,a=cat.getPointAtLength(Math.max(0,s-1)),b=cat.getPointAtLength(Math.min(L,s+1)),p=cat.getPointAtLength(s),h=Math.hypot(b.x-a.x,b.y-a.y);P.push({x:p.x,y:p.y,nx:(b.y-a.y)/h,ny:-(b.x-a.x)/h})}
+const iE=P.findIndex(p=>p.y>374),iS=P.findIndex(p=>p.x>425&&p.y>470);
+const inn=[[160,52],[125,52],[125,230],[188,232],...P.map(p=>[p.x,p.y])],out=P.slice().reverse().map(p=>[p.x+p.nx*21,p.y+p.ny*21]);
+const path={ok:[...inn,[640,480]],pull:[[640,480],...inn.slice().reverse()],clot:[...inn,[532,470],[560,464],[640,464]],short:[...inn,[534,480],[534,501],[430,501],[412,516],[430,530],[640,530]],long:[...inn,[534,480],[534,459],...out,[192,180],[141,176],[141,112]]};
+// 每條路線先取樣成點，播放時直接查表，畫面才順
+const R={};for(const k in path){route.setAttribute('d','M'+path[k].map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join('L'));const n=Math.floor(route.getTotalLength()/2);R[k]=Array.from({length:n+1},(_,i)=>{const p=route.getPointAtLength(i*2);return[p.x,p.y]})}
+const A=[0,0,640,590],Z=[280,258,360,331.9],Q=[0,0,390,359.5];
+// d 秒數、r 路線、f 起始位置、sh 鞘的長度變化（0 沒有，1 短，2 長）、pl 活塞位置
+const S=[
+{n:'認識構造',d:9,v:A,pl:[300,300],c:'這是 Port-A 的切面。角針穿過皮膚，插進圓盤；圓盤接著導管，導管末端泡在大血管裡。'},
+{n:'正常：推藥',d:9,v:A,b:'推藥',r:'ok',f:0,pl:[320,200],c:'正常時推藥，藥水從導管末端流進血管，馬上被血流帶走。'},
+{n:'正常：回抽',d:9,v:A,b:'回抽',r:'pull',f:0,pl:[180,330],c:'正常時回抽，血從導管末端被吸進來，空針裡看得到血。'},
+{n:'長出纖維鞘',d:10,v:Z,sh:[0,1],pl:[240,240],c:'導管是外來物。血液裡的蛋白會黏在導管外面，包成一層膜，像替水管穿上襪子。這就是纖維鞘。'},
+{n:'短鞘：推藥',d:10,v:Z,b:'推藥',r:'short',f:560,sh:[1,1],pl:[300,220],c:'推藥時，管口被套住，藥水只好折返，從鞘的開口流回血管。所以推得進去。'},
+{n:'短鞘：回抽',d:9,v:Z,b:'回抽',x:1,sh:[1,1],pl:[240,262],c:'回抽時，鞘被吸扁，貼住管口，血進不來。所以抽不到血。'},
+{n:'鞘越包越長',d:8,v:A,sh:[1,2],pl:[300,300],c:'有些鞘會沿著導管，一路包到血管的入口。'},
+{n:'藥水倒流',d:13,v:A,b:'推藥',r:'long',f:420,sh:[2,2],pl:[320,200],c:'這時推藥，藥水在鞘裡倒著走，從血管入口跑出去，沿導管外面流回圓盤周圍的皮下。手感可能還是很順。'},
+{n:'沿針滲水',d:10,v:Q,b:'推藥',r:'long',f:2000,sh:[2,2],pl:[200,170],c:'藥水積在圓盤周圍，再沿著針往外滲。針明明在圓盤裡，針口卻滲水，這是可能的原因之一。'},
+{n:'血塊：推藥',d:9,v:Z,b:'推藥',r:'clot',f:560,k:1,pl:[300,220],c:'另一種情形是血塊卡在管口。推藥時血塊被頂開，藥水還過得去。'},
+{n:'血塊：回抽',d:10,v:Z,b:'回抽',x:1,k:1,pl:[240,262],c:'回抽時血塊被吸回來，像塞子蓋住管口，血進不來。如果完全塞死，連推都推不動。'},
+{n:'記住三件事',d:13,v:A,pl:[300,300],end:1,c:'推得順，不等於安全。X 光看不到纖維鞘。沒有回血，先不給藥，通知醫師。'}];
+let sum=0;for(const s of S){s.t0=sum;sum+=s.d}
+const mk=(g,n,r)=>Array.from({length:n},()=>{const c=document.createElementNS(NS,'circle');c.setAttribute('r',r);g.append(c);return c});
+const flow=mk($('flow'),22,6),dots=mk($('dots'),60,6),show=(e,on)=>{e.style.display=on?'':'none'};
+let T=0,playing=false,rate=1,cur=-1,voice=false,hold=0;
+$('seek').max=sum;
+document.querySelector('.list').insertAdjacentHTML('beforeend',S.map((s,i)=>'<button id="s'+i+'">'+s.n+'</button>').join(''));
+const at=()=>{let i=S.length-1;while(i&&T<S[i].t0)i--;return i},fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function say(){try{speechSynthesis.cancel();if(!voice||!playing)return;const u=new SpeechSynthesisUtterance(S[cur].c);u.lang='zh-TW';u.rate=rate<1?.8:1;const v=speechSynthesis.getVoices().find(v=>/zh[-_]TW/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+function render(){
+ const i=at(),s=S[i],t=T-s.t0,q=cl(t/s.d);
+ if(i!==cur){cur=i;hold=0;$('cap').textContent=s.c;S.forEach((_,j)=>$('s'+j).setAttribute('aria-current',j===i));$('badge').textContent=s.b||'';$('badge').style.background=s.b==='推藥'?'#005fb0':'#8c1226';show($('badge'),!!s.b);$('card').hidden=!s.end;show($('card'),!!s.end);say()}
+ const from=i?S[i-1].v:s.v,k=ease(t/1.3);$('svg').setAttribute('viewBox',s.v.map((v,j)=>mix(from[j],v,k).toFixed(1)).join(' '));
+ const suck=s.x?ease((t-1.2)/1):0;
+ show($('sheath'),!!s.sh);
+ if(s.sh){const g=mix(s.sh[0],s.sh[1],ease((t-1.4)/4.5)),idx=Math.round(g<1?mix(N,iS,g):mix(iS,iE,g-1)),w=mix(58,38,suck)*(g<.15?g/.15:1);
+  $('sh1').setAttribute('points',P.slice(idx).map(p=>p.x.toFixed(1)+','+p.y.toFixed(1)).join(' ')+(suck<.5?' 528,480':''));$('sh1').setAttribute('stroke-width',w);$('sh2').setAttribute('cx',mix(528,518,suck));$('sh2').setAttribute('r',w/2)}
+ const c=s.k?(s.x?suck:1-ease((t-.4)/.8)):0;show($('clot'),!!s.k);$('clot').setAttribute('transform','translate('+mix(540,531,c)+' '+mix(506,480,c)+') rotate('+mix(-55,0,c)+')');
+ $('lab').textContent=s.k?'血塊':s.sh&&(s.sh[0]||t>3)?'纖維鞘':'';$('lab').setAttribute('x',s.k?550:440);$('lab').setAttribute('y',s.k?548:440);
+ show($('stop'),s.x&&suck>.9);
+ const pts=s.r?R[s.r]:[],len=pts.length*2,front=s.r?s.f+Math.max(0,t-.6)*165:0;
+ dots.forEach((d,j)=>{const a=front%28+j*28,on=!!s.r&&a<Math.min(front,len-2);show(d,on);if(on){const p=pts[Math.floor(a/2)];d.setAttribute('cx',p[0]);d.setAttribute('cy',p[1])}});
+ $('dots').setAttribute('fill',s.r==='pull'?'#d21f3c':'#0070d2');
+ const wet=s.r==='long'?cl((front-len+170)/260):0;$('pool').setAttribute('opacity',wet*.6);
+ show($('leak'),s.r==='long'&&front>len);
+ const x=mix(s.pl[0],s.pl[1],s.x?suck:ease(q)),red=s.r==='pull';$('plg').setAttribute('transform','translate('+(x-300)+' 0)');$('fluid').setAttribute('width',s.x||s.end||(red&&front<len)?0:x-160);$('fluid').setAttribute('fill',red?'#b3203a':'#2f95e6');
+ flow.forEach((d,j)=>{d.setAttribute('cx',(j*97+T*60)%660-10);d.setAttribute('cy',418+(j*53)%126)});
+ $('seek').value=T;$('clock').textContent=fmt(T)+'／'+fmt(sum);
+}
+function set(p){playing=p;$('play').textContent=p?'暫停':T>=sum-.05?'重播':'播放';if(p)say();else try{speechSynthesis.cancel()}catch(e){}}
+function go(v){T=cl(v,0,sum-.01);cur=-1;render();if(!playing)$('play').textContent='播放'}
+$('play').onclick=()=>{if(!playing&&T>=sum-.05){T=0;cur=-1}set(!playing);render()};
+$('prev').onclick=()=>go(S[Math.max(0,at()-1)].t0);
+$('next').onclick=()=>go(S[Math.min(S.length-1,at()+1)].t0);
+$('seek').oninput=e=>{const v=+e.target.value;T=cl(v,0,sum-.01);render();if(!playing)$('play').textContent='播放'};
+$('slow').onclick=e=>{rate=rate<1?1:.6;e.target.setAttribute('aria-pressed',rate<1);say()};
+$('voice').onclick=e=>{voice=!voice;e.target.setAttribute('aria-pressed',voice);say()};
+document.querySelector('.list').onclick=e=>{const b=e.target.closest('button');if(b){go(S[+b.id.slice(1)].t0);if(!playing)set(true)}};
+let last=0;
+const loop=n=>{const dt=Math.min(.05,(n-last)/1000);last=n;
+ if(playing){const s=S[at()],end=s.t0+s.d;let nt=T+dt*rate,talk=false;try{talk=voice&&speechSynthesis.speaking}catch(e){}
+  // 旁白還沒講完就停在這一段，最多多等 15 秒
+  if(nt>=end&&talk&&hold<15){hold+=dt;nt=end-.001}
+  if(nt>=sum){T=sum-.01;set(false);$('play').textContent='重播'}else T=nt;
+  render()}
+ requestAnimationFrame(loop)};
+const q0=+(location.hash.match(/^#t(\d+)$/)||[])[1]||0;
+go(q0);
+if(!q0&&!matchMedia('(prefers-reduced-motion:reduce)').matches)set(true);
+requestAnimationFrame(loop);
+}
+</script>
+</body></html>
